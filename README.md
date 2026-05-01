@@ -4,8 +4,6 @@ mspec trans lesbian
 
 do not include me in any discourse whether that be lgbtq pro/antiship etc i dont give a fuuuuuuuuaackkk
 
-misandrist
-
 ![](https://komarev.com/ghpvc/?username=gapteethed&color=blueviolet&style=for-the-badge)
 
 go check out my [spouse](https://github.com/M1LESUPSHUR)
