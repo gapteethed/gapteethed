@@ -1,6 +1,6 @@
 20 yr old minor
 
-mspec trans lesbian
+mspec trans lesbian cuban
 
 do not include me in any discourse whether that be lgbtq pro/antiship etc i dont give a fuuuuuuuuaackkk
 
