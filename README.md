@@ -1,8 +1,6 @@
-20 yr old minor
+21 yr old minor
 
-mspec trans lesbian cuban
-
-do not include me in any discourse whether that be lgbtq pro/antiship etc i dont give a fuuuuuuuuaackkk
+mspec transfem cuban
 
 ![](https://komarev.com/ghpvc/?username=gapteethed&color=blueviolet&style=for-the-badge)
 
