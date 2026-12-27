@@ -2,7 +2,7 @@
 
 mspec transfem cuban
 
-![](https://komarev.com/ghpvc/?username=gapteethed&color=blueviolet&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=gapteethed&color=blueviolet&style=for-the-badge=perverts)
 
 go check out my [spouse](https://github.com/M1LESUPSHUR)
 
